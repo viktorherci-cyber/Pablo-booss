@@ -1,0 +1,6 @@
+{
+  "name": "Admin Tools",
+  "description": "Помощник администратора Grand Mobile RP: сканер репортов (Accessibility + ML Kit OCR), своя клавиатура с быстрыми ответами и независимая плавающая панель наказаний.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

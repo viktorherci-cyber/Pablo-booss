@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Admin Tools</string>
+    <string name="ime_label">Admin Keyboard</string>
+    <string name="ime_subtype_ru">Русский (Admin)</string>
+    <string name="accessibility_service_label">Admin Tools — Сканер репортов</string>
+    <string name="accessibility_service_description">Читает только текстовые элементы внутри выбранной администратором зоны репортов Grand Mobile RP. Не собирает пароли и данные вне выделенной области.</string>
+    <string name="notif_channel_scanner">Сканер репортов</string>
+    <string name="notif_channel_panel">Плавающая панель</string>
+    <string name="notif_scanner_title">Сканер репортов активен</string>
+    <string name="notif_scanner_text">Отслеживание выбранной зоны экрана</string>
+    <string name="notif_panel_title">Плавающая панель ADMIN активна</string>
+    <string name="notif_panel_text">Нажмите на кнопку поверх игры для наказаний</string>
+    <string name="action_stop">Остановить</string>
+</resources>
